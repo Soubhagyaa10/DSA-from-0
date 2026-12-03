@@ -1,4 +1,4 @@
-vgvg
+vg
 //Move all zeros to the end
 
 #include <iostream>
