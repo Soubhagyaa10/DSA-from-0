@@ -1,4 +1,4 @@
-csd
+sd
 //Move all zeros to the end
 
 #include <iostream>
