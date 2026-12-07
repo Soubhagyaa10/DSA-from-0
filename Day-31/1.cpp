@@ -1,4 +1,4 @@
-102
+10
 //Move all zeros to the end
 
 #include <iostream>
