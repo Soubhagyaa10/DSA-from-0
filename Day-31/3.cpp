@@ -1,4 +1,4 @@
-cfjh//Rotate an array to the right by K positions
+fjh//Rotate an array to the right by K positions
 #include <iostream>
 using namespace std;
 int main(){
